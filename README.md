@@ -72,13 +72,9 @@ Creating eye-catching designs, branding materials, social media creatives, and p
 
 ## 📫 Connect With Me
 
-📧 yourmail@gmail.com
+📧 md.asarudeenb@gmail.com
 
-📱 Instagram: @your_instagram
-
-💼 LinkedIn: your-linkedin
-
-🌐 Portfolio: yourwebsite.com
+💼 LinkedIn: md.asarudeenb@gmail.com
 
 ---
 
